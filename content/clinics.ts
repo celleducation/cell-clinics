@@ -22,6 +22,22 @@ export type Clinic = {
 
 const clinicDirectory: Clinic[] = [
   {
+    slug: "youn-ju-lee-kassel",
+    name: "Praxis Dr. med. Youn-Ju Lee",
+    practitioner: "Dr. med. Youn-Ju Lee",
+    berufsgruppe: "Arztpraxis",
+    profileAvailable: true,
+    city: "Kassel",
+    region: "Hessen",
+    countryCode: "DE",
+    coordinates: {lat: 51.2955418, lng: 9.4521680},
+    address: "Rhönplatz 2, 34134 Kassel",
+    website: "https://praxis-dr-lee-kassel.de/",
+    phone: "+49 561 401518",
+    contactEmail: "info@praxis-rhoenplatz.de",
+    images: ["/clinics/youn-ju-lee/portrait.webp"]
+  },
+  {
     slug: "ronja-loeber-handwerker-kassel",
     name: "For You - Holistic Medical Aesthetics",
     practitioner: "Dr. med. Ronja Löber-Handwerker",

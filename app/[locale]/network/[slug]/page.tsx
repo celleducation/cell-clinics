@@ -1,3 +1,5 @@
+import {LeeProfile} from "@/components/LeeProfile";
+import {leeCopy} from "@/content/lee";
 import {SchmookProfile} from "@/components/SchmookProfile";
 import {schmookCopy} from "@/content/schmook";
 import {ClinicProfileLabel} from "@/components/ClinicProfileLabel";
@@ -40,6 +42,10 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
   const {locale, slug} = await params;
   const clinic = getClinic(slug);
   if (!clinic?.profileAvailable) return {};
+  if (slug === "youn-ju-lee-kassel") {
+    const copy = leeCopy[locale as keyof typeof leeCopy];
+    return pageMetadata({locale, path: `/network/${slug}`, title: copy.title, description: copy.intro, image: "/clinics/youn-ju-lee/portrait.webp", imageWidth: 640, imageHeight: 960, imageAlt: copy.portraitAlt});
+  }
   if (slug === "claudia-schmook-bad-soden") {
     const copy = schmookCopy[locale as keyof typeof schmookCopy];
     return pageMetadata({locale, path: `/network/${slug}`, title: copy.title, description: copy.intro, image: "/clinics/claudia-schmook/portrait.webp", imageWidth: 1280, imageHeight: 852, imageAlt: copy.portraitAlt});
@@ -116,6 +122,7 @@ export default async function ClinicPage({params}: {params: Promise<{locale: str
   if (slug === "julia-napolitano-gil-esslingen") permanentRedirect(`/${locale}/network/julia-napolitano-gil-goeppingen`);
   const clinic = getClinic(slug);
   if (!clinic?.profileAvailable) notFound();
+  if (slug === "youn-ju-lee-kassel") return <LeeProfile clinic={clinic} locale={locale} />;
   if (slug === "claudia-schmook-bad-soden") return <SchmookProfile clinic={clinic} locale={locale} />;
   if (slug === "ivan-goecze-mintraching") return <GoeczeProfile clinic={clinic} locale={locale} />;
   if (slug === "franziska-eisenbrandt-eggenstein-leopoldshafen") return <EisenbrandtProfile clinic={clinic} locale={locale} />;

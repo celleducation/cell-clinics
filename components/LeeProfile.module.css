@@ -1,0 +1,25 @@
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+}
+.heroGrid h1 { font-size: clamp(2.4rem, 4.5vw, 4.5rem); }
+.role { color: var(--navy); font-weight: 600; margin: 0 0 20px; }
+.portrait {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  justify-self: center;
+  border-radius: 28px;
+  box-shadow: 0 20px 54px rgba(16, 60, 97, .1);
+}
+.fees { margin-top: 40px; max-width: 80ch; }
+.fees h3 { color: var(--navy); font-size: 1.3rem; margin: 0 0 16px; }
+.fees :global(.button) { margin-top: 16px; }
+@media (max-width: 800px) {
+  .heroGrid { grid-template-columns: minmax(0, 1fr); }
+  .heroGrid h1 { font-size: clamp(2.4rem, 9vw, 3.5rem); }
+  .portrait { max-width: 360px; }
+}
