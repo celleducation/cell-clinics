@@ -481,16 +481,6 @@ const clinicDirectory: Clinic[] = [
     contactEmail: "info@praxisklinik-bucur.de",
     address: "Nikolaus-Lenau-Str. 11, 76199 Karlsruhe, Deutschland",
     images: ["/clinics/bucur/portrait.webp", "/clinics/bucur/reception.webp"]
-  },
-  {
-    slug: "youn-ju-lee-kassel",
-    berufsgruppe: "unknown",
-    name: "Dr. Youn-Ju Lee",
-    practitioner: "Dr. Youn-Ju Lee",
-    city: "Kassel",
-    region: "Hessen",
-    countryCode: "DE",
-    coordinates: {lat: 51.3127, lng: 9.4797}
   }
 ];
 
