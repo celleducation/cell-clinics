@@ -6,6 +6,7 @@ import type {Clinic} from "@/content/clinics";
 import {jsonLd, SITE_URL} from "@/lib/seo";
 import shared from "./SchmookProfile.module.css";
 import styles from "./LeeProfile.module.css";
+import visual from "./RonjaProfile.module.css";
 
 export function RonjaProfile({clinic, locale}: {clinic: Clinic; locale: string}) {
   const c = ronjaCopy[locale as keyof typeof ronjaCopy];
@@ -42,8 +43,13 @@ export function RonjaProfile({clinic, locale}: {clinic: Clinic; locale: string})
     <section className="section section-soft">
       <div className="container">
         <SectionHeading title={c.focusTitle} intro={c.focusIntro} />
-        <div className={shared.cards}>
-          {c.topics.map(([title, text]) => <article className={shared.card} key={title}><h3>{title}</h3><p>{text}</p></article>)}
+        <div className={visual.cards}>
+          {c.topics.map(([title, text], index) => <article className={shared.card} key={title}>
+            {index >= 4 && <Image className={visual.graphic}
+              src={index === 4 ? "/images/cell-science/digestion.webp" : "/images/cell-science/cell-regulation.webp"}
+              alt="" width={1400} height={788} sizes="(max-width: 700px) 90vw, 560px" />}
+            <h3>{title}</h3><p>{text}</p>
+          </article>)}
         </div>
       </div>
     </section>

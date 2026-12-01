@@ -1,0 +1,17 @@
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.graphic {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1400 / 788;
+  object-fit: contain;
+  border-radius: 20px;
+  margin-bottom: 28px;
+}
+@media (max-width: 700px) {
+  .cards { grid-template-columns: minmax(0, 1fr); }
+}
