@@ -1,3 +1,5 @@
+import {RonjaProfile} from "@/components/RonjaProfile";
+import {ronjaCopy} from "@/content/ronja";
 import {LeeProfile} from "@/components/LeeProfile";
 import {leeCopy} from "@/content/lee";
 import {SchmookProfile} from "@/components/SchmookProfile";
@@ -42,6 +44,10 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
   const {locale, slug} = await params;
   const clinic = getClinic(slug);
   if (!clinic?.profileAvailable) return {};
+  if (slug === "ronja-loeber-handwerker-kassel") {
+    const copy = ronjaCopy[locale as keyof typeof ronjaCopy];
+    return pageMetadata({locale, path: `/network/${slug}`, title: copy.title, description: copy.intro, image: "/clinics/ronja-loeber-handwerker/portrait.webp", imageWidth: 1000, imageHeight: 1116, imageAlt: clinic.practitioner});
+  }
   if (slug === "youn-ju-lee-kassel") {
     const copy = leeCopy[locale as keyof typeof leeCopy];
     return pageMetadata({locale, path: `/network/${slug}`, title: copy.title, description: copy.intro, image: "/clinics/youn-ju-lee/portrait.webp", imageWidth: 640, imageHeight: 960, imageAlt: copy.portraitAlt});
@@ -122,6 +128,7 @@ export default async function ClinicPage({params}: {params: Promise<{locale: str
   if (slug === "julia-napolitano-gil-esslingen") permanentRedirect(`/${locale}/network/julia-napolitano-gil-goeppingen`);
   const clinic = getClinic(slug);
   if (!clinic?.profileAvailable) notFound();
+  if (slug === "ronja-loeber-handwerker-kassel") return <RonjaProfile clinic={clinic} locale={locale} />;
   if (slug === "youn-ju-lee-kassel") return <LeeProfile clinic={clinic} locale={locale} />;
   if (slug === "claudia-schmook-bad-soden") return <SchmookProfile clinic={clinic} locale={locale} />;
   if (slug === "ivan-goecze-mintraching") return <GoeczeProfile clinic={clinic} locale={locale} />;

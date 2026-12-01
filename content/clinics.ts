@@ -45,8 +45,13 @@ const clinicDirectory: Clinic[] = [
     city: "Kassel",
     region: "Hessen",
     countryCode: "DE",
-    listingOnly: true,
-    coordinates: {lat: 51.3144341, lng: 9.4908502}
+    profileAvailable: true,
+    coordinates: {lat: 51.3144341, lng: 9.4908502},
+    address: "Wilhelmstraße 1, 34117 Kassel",
+    website: "https://www.for-you-aesthetics.de/",
+    contactEmail: "info@for-you-aesthetics.de",
+    phone: "+49 175 9625216",
+    images: ["/clinics/ronja-loeber-handwerker/portrait.webp"]
   },
   {
     slug: "franziska-eisenbrandt-eggenstein-leopoldshafen",
