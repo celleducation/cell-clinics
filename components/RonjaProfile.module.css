@@ -15,3 +15,21 @@
 @media (max-width: 700px) {
   .cards { grid-template-columns: minmax(0, 1fr); }
 }
+
+.portrait { aspect-ratio: 3 / 4; object-fit: cover; object-position: center 30%; }
+.consultation {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 28px;
+  justify-self: center;
+}
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.gallery img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 26px; }
+@media (max-width: 700px) { .gallery { grid-template-columns: minmax(0, 1fr); } }
+
+.logo { display: block; width: 180px; height: auto; margin-bottom: 28px; border-radius: 16px; }

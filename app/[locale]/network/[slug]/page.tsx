@@ -46,7 +46,7 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
   if (!clinic?.profileAvailable) return {};
   if (slug === "ronja-loeber-handwerker-kassel") {
     const copy = ronjaCopy[locale as keyof typeof ronjaCopy];
-    return pageMetadata({locale, path: `/network/${slug}`, title: copy.title, description: copy.intro, image: "/clinics/ronja-loeber-handwerker/portrait.webp", imageWidth: 1000, imageHeight: 1116, imageAlt: clinic.practitioner});
+    return pageMetadata({locale, path: `/network/${slug}`, title: copy.title, description: copy.intro, image: "/clinics/ronja-loeber-handwerker/portrait-new.webp", imageWidth: 900, imageHeight: 1600, imageAlt: clinic.practitioner});
   }
   if (slug === "youn-ju-lee-kassel") {
     const copy = leeCopy[locale as keyof typeof leeCopy];
