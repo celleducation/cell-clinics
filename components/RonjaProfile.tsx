@@ -73,8 +73,13 @@ export function RonjaProfile({clinic, locale}: {clinic: Clinic; locale: string})
             <a className="button button-secondary" href={`tel:${clinic.phone?.replaceAll(" ", "")}`}>{clinic.phone}</a>
             <a className="button button-secondary" href={`mailto:${clinic.contactEmail}`}>{c.email}</a>
             <a className="button button-secondary" href={clinic.website} target="_blank" rel="noopener noreferrer">{c.website}<ArrowUpRight size={16} aria-hidden="true" /></a>
+            <a className="button button-secondary" href="https://www.instagram.com/holistic_medical_aesthetics/" target="_blank" rel="noopener noreferrer">Instagram<ArrowUpRight size={16} aria-hidden="true" /></a>
           </div>
         </address>
+      </div>
+      <div className={`container ${visual.signature}`}>
+        <Image src="/clinics/ronja-loeber-handwerker/signature.png" alt={c.signatureAlt} width={320} height={108} sizes="280px" />
+        <p>{clinic.practitioner}</p>
       </div>
     </section>
   </>;

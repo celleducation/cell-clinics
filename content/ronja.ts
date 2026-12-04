@@ -48,7 +48,8 @@ export const ronjaCopy = {
     "mallorca": "Auf Mallorca arbeitet Dr. Löber-Handwerker mit Dr. Huw Jones in der Olea Rejva Clinic zusammen. Termine und die genaue Anfahrt stimmen Sie direkt mit ihr ab.",
     "hours": "Termine nach Vereinbarung in Kassel und auf Mallorca.",
     "languages": "Beratung auf Deutsch, Englisch und Spanisch.",
-    "whatsapp": "Per WhatsApp anfragen"
+    "whatsapp": "Per WhatsApp anfragen",
+    "signatureAlt": "Signatur von Dr. med. Ronja Löber-Handwerker"
   },
   "en": {
     "title": "Dr. med. Ronja Löber-Handwerker · Aesthetic medicine in Kassel",
@@ -99,7 +100,8 @@ export const ronjaCopy = {
     "mallorca": "In Mallorca, Dr Löber-Handwerker works with Dr Huw Jones at Olea Rejva Clinic. Please arrange appointments and confirm directions directly with her.",
     "hours": "Appointments by arrangement in Kassel and Mallorca.",
     "languages": "Consultations in German, English and Spanish.",
-    "whatsapp": "Enquire via WhatsApp"
+    "whatsapp": "Enquire via WhatsApp",
+    "signatureAlt": "Signature of Dr. med. Ronja Löber-Handwerker"
   },
   "es": {
     "title": "Dra. Ronja Löber-Handwerker · Medicina estética en Kassel",
@@ -150,6 +152,7 @@ export const ronjaCopy = {
     "mallorca": "En Mallorca, la Dra. Löber-Handwerker trabaja con el Dr. Huw Jones en Olea Rejva Clinic. Concierte su cita y confirme cómo llegar directamente con ella.",
     "hours": "Atención con cita previa en Kassel y Mallorca.",
     "languages": "Consultas en alemán, inglés y español.",
-    "whatsapp": "Consultar por WhatsApp"
+    "whatsapp": "Consultar por WhatsApp",
+    "signatureAlt": "Firma de la Dra. Ronja Löber-Handwerker"
   }
 };

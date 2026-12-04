@@ -33,3 +33,7 @@
 @media (max-width: 700px) { .gallery { grid-template-columns: minmax(0, 1fr); } }
 
 .logo { display: block; width: 180px; height: auto; margin-bottom: 28px; border-radius: 16px; }
+
+.signature { margin-top: 36px; text-align: center; }
+.signature img { display: block; width: min(280px, 100%); height: auto; margin: 0 auto; }
+.signature p { margin: 12px 0 0; color: var(--navy); font-size: .9rem; }
