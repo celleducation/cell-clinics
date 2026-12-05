@@ -9,7 +9,7 @@ export const partnerInquirySchema = z.object({
   clinicType: z.string().trim().min(2).max(120),
   profession: z.string().trim().min(2).max(120),
   primaryContact: z.string().trim().min(2).max(160),
-  email: z.string().email().max(200),
+  email: z.string().trim().email().max(200),
   phone: z.string().max(80).optional(),
   consent: z.literal("on"),
   companyFax: z.literal(""),

@@ -22,7 +22,7 @@ export async function POST(request: NextRequest) {
   const blocked = checkFormSubmission(request, body, "partner");
   if (blocked) return blocked;
   const parsed = partnerInquirySchema.safeParse(body);
-  if (!parsed.success) return NextResponse.json({error: "Invalid submission"}, {status: 400});
+  if (!parsed.success) return NextResponse.json({error: "Invalid submission", code: "VALIDATION", fields: parsed.error.issues.map((issue) => issue.path[0])}, {status: 400});
   const {clinicName, website, country, clinicType, profession, primaryContact, email, phone, consent} = parsed.data;
   const data = {clinicName, website, country, clinicType, profession, primaryContact, email, phone, consent};
   const rows = Object.entries({...data, submissionDate: new Date().toISOString()})

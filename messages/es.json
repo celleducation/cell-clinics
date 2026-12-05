@@ -773,7 +773,12 @@
     "retry": "Volver a cargar el formulario",
     "success": "Gracias por su solicitud. Nuestro equipo revisará sus datos y contactará con usted.",
     "error": "No se pudo enviar su solicitud automáticamente.",
-    "emailFallback": "Enviar la solicitud completa por correo electrónico"
+    "emailFallback": "Enviar la solicitud completa por correo electrónico",
+    "validation": "Revise los datos. Los campos de texto obligatorios deben tener al menos dos caracteres y se requiere un correo electrónico válido.",
+    "verification": "No se pudo completar la comprobación de seguridad. Inténtelo de nuevo. Sus datos se han conservado.",
+    "rateLimit": "Demasiados intentos. Inténtelo más tarde o utilice el enlace de correo electrónico.",
+    "delivery": "No se pudo entregar la solicitud al servicio de correo. Inténtelo de nuevo o utilice el enlace de correo electrónico.",
+    "network": "No se pudo confirmar el envío. Compruebe su conexión. Si es necesario, utilice el enlace de correo y mencione su intento anterior."
   },
   "audience": {
     "label": "Elegir público",

@@ -773,7 +773,12 @@
     "retry": "Formular erneut laden",
     "success": "Vielen Dank für Ihre Anfrage. Unser Team prüft Ihre Angaben und meldet sich bei Ihnen.",
     "error": "Ihre Anfrage konnte nicht automatisch gesendet werden.",
-    "emailFallback": "Ausgefüllte Anfrage per E-Mail senden"
+    "emailFallback": "Ausgefüllte Anfrage per E-Mail senden",
+    "validation": "Bitte prüfen Sie die Eingaben. Pflichtfelder müssen mindestens zwei Zeichen enthalten; die E-Mail-Adresse muss gültig sein.",
+    "verification": "Die Sicherheitsprüfung konnte nicht abgeschlossen werden. Bitte versuchen Sie es erneut. Ihre Eingaben bleiben erhalten.",
+    "rateLimit": "Es gab zu viele Versuche. Bitte versuchen Sie es später erneut oder nutzen Sie den E-Mail-Link.",
+    "delivery": "Die Anfrage konnte nicht an den Maildienst übergeben werden. Bitte versuchen Sie es erneut oder nutzen Sie den E-Mail-Link.",
+    "network": "Der Versand konnte nicht bestätigt werden. Bitte prüfen Sie Ihre Verbindung. Nutzen Sie bei Bedarf den E-Mail-Link und weisen Sie auf den vorherigen Versuch hin."
   },
   "audience": {
     "label": "Zielgruppe wählen",

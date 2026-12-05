@@ -36,6 +36,7 @@ for (const [file, name] of [['PatientInquiryForm', 'PatientInquiryForm'], ['Part
   for (const failed of [false, true]) {
     const component = load(`components/${file}.tsx`, {
       'next-intl': translations,
+      '@/i18n/navigation': {Link: ({href, children}) => React.createElement('a', {href}, children)},
       './useFormChallenge': {useFormChallenge: () => ({token: failed ? '' : 'test-token', failed, retry() {}})}
     })[name];
     const html = renderToStaticMarkup(React.createElement(component));
@@ -45,6 +46,34 @@ for (const [file, name] of [['PatientInquiryForm', 'PatientInquiryForm'], ['Part
     assert.equal(/type="submit" disabled/.test(html), failed);
   }
 }
+
+// Browser submission recovery: only a pre-delivery token rejection may retry.
+const {submitPartner} = load('lib/submit-partner.ts');
+const savedFetch = globalThis.fetch;
+try {
+  let calls = [];
+  globalThis.fetch = async (url, options) => {
+    calls.push(options);
+    if (calls.length === 1) return Response.json({code: 'CHALLENGE_EXPIRED'}, {status: 400});
+    if (calls.length === 2) return Response.json({token: 'fresh-token'});
+    assert.equal(JSON.parse(options.body).formToken, 'fresh-token');
+    return Response.json({ok: true});
+  };
+  await submitPartner({formToken: 'expired-token'});
+  assert.equal(calls.length, 3);
+  for (const [status, code, reason] of [[400, 'VALIDATION', 'validation'], [429, 'RATE_LIMITED', 'rateLimit'], [502, '', 'delivery']]) {
+    let attempts = 0;
+    globalThis.fetch = async () => { attempts++; return Response.json({code}, {status}); };
+    await assert.rejects(submitPartner({}), error => error.reason === reason);
+    assert.equal(attempts, 1, 'No automatic retry after validation/rate limit/delivery failure');
+  }
+  let attempts = 0;
+  globalThis.fetch = async () => { attempts++; throw new Error('Connection interrupted'); };
+  await assert.rejects(submitPartner({}), error => error.reason === 'network');
+  assert.equal(attempts, 1, 'Ambiguous failures must not resend');
+  globalThis.fetch = async () => Response.json({});
+  await assert.rejects(submitPartner({}), error => error.reason === 'delivery');
+} finally { globalThis.fetch = savedFetch; }
 
 process.env.NODE_ENV = 'production';
 process.env.VERCEL = '1';

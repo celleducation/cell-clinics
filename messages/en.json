@@ -773,7 +773,12 @@
     "retry": "Reload form",
     "success": "Thank you for your inquiry. Our team will review your details and contact you.",
     "error": "Your inquiry could not be sent automatically.",
-    "emailFallback": "Send the completed inquiry by email"
+    "emailFallback": "Send the completed inquiry by email",
+    "validation": "Please check your entries. Required text fields need at least two characters and a valid email address is required.",
+    "verification": "The security check could not be completed. Please try again. Your entries have been kept.",
+    "rateLimit": "Too many attempts. Please try again later or use the email link.",
+    "delivery": "The enquiry could not be handed to the email service. Please try again or use the email link.",
+    "network": "Sending could not be confirmed. Please check your connection. If needed, use the email link and mention your earlier attempt."
   },
   "audience": {
     "label": "Choose audience",

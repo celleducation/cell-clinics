@@ -72,8 +72,8 @@ export function verifyFormToken(token: unknown, kind: FormKind, ip: string, key:
   return timingSafeEqual(Buffer.from(parts[3], "hex"), Buffer.from(expected, "hex"));
 }
 
-function failure(status: number, retryAfter?: number) {
-  return Response.json({error: status === 429 ? "Too many requests" : "Submission could not be verified"}, {
+function failure(status: number, retryAfter?: number, code = status === 429 ? "RATE_LIMITED" : "UNAVAILABLE") {
+  return Response.json({code, error: status === 429 ? "Too many requests" : "Submission could not be verified"}, {
     status, headers: {"Cache-Control": "no-store", ...(retryAfter ? {"Retry-After": String(retryAfter)} : {})}
   });
 }
@@ -98,7 +98,8 @@ export function checkFormSubmission(request: Request, data: unknown, kind: FormK
     if (retry) return failure(429, retry);
     if (!data || typeof data !== "object" || Array.isArray(data)) return failure(400);
     const fields = data as Record<string, unknown>;
-    if (fields.companyFax !== "" || !verifyFormToken(fields.formToken, kind, ip, key)) return failure(400);
+    if (fields.companyFax !== "") return failure(400);
+    if (!verifyFormToken(fields.formToken, kind, ip, key)) return failure(400, undefined, "CHALLENGE_EXPIRED");
     return null;
   } catch {
     return failure(503);
