@@ -7,6 +7,7 @@ import type {Clinic} from "@/content/clinics";
 import {jsonLd, SITE_URL} from "@/lib/seo";
 import shared from "./SchmookProfile.module.css";
 import styles from "./LeeProfile.module.css";
+import profile from "./KhmelyovaProfile.module.css";
 
 export function KhmelyovaProfile({clinic, locale}: {clinic: Clinic; locale: string}) {
   const c = khmelyovaCopy[locale as keyof typeof khmelyovaCopy];
@@ -15,7 +16,7 @@ export function KhmelyovaProfile({clinic, locale}: {clinic: Clinic; locale: stri
       "@context": "https://schema.org", "@type": "Physician",
       name: clinic.name, url: `${SITE_URL}/${locale}/network/${clinic.slug}`,
       image: `${SITE_URL}/clinics/alina-khmelyova/portrait.webp`,
-      telephone: clinic.phone, email: clinic.contactEmail, sameAs: clinic.website,
+      telephone: clinic.phone, sameAs: clinic.website,
       address: {"@type": "PostalAddress", streetAddress: "Hohlstrasse 532", postalCode: "8048", addressLocality: "Zürich", addressCountry: "CH"}
     })}} />
     <section className={shared.hero}>
@@ -53,30 +54,29 @@ export function KhmelyovaProfile({clinic, locale}: {clinic: Clinic; locale: stri
     <section className="section">
       <div className={`container ${shared.detailsGrid}`}>
         <div className={shared.card}>
+          <Image className={shared.detailGraphic} src="/images/cellclinic-diagnostics.png" alt="" width={1415} height={1086} sizes="(max-width: 800px) 85vw, 500px" />
           <SectionHeading title={c.practiceTitle} /><p>{c.practiceText}</p>
         </div>
         <div className={shared.card}>
+          <Image className={shared.detailGraphic} src="/images/cellclinic-mitochondria.png" alt="" width={1672} height={934} sizes="(max-width: 800px) 85vw, 500px" />
           <SectionHeading title={c.approachTitle} /><p>{c.approachText}</p>
         </div>
       </div>
     </section>
-    <section className="section section-soft">
-      <div className={`container ${shared.detailsGrid}`}>
-        <div><SectionHeading title={c.hoursTitle} /><p>{c.hours}</p></div>
-        <div><SectionHeading title={c.languagesTitle} /><p>{c.languages}</p></div>
-      </div>
-    </section>
     <section id="contact" className="section clinic-profile-contact">
       <div className="container clinic-profile-contact-card">
-        <div><h2 className="section-title">{c.contactTitle}</h2><p>{c.contactText}</p></div>
+        <div><h2 className="section-title">{c.contactTitle}</h2><p>{c.contactText}</p>
+          <dl className={profile.facts}>
+            <div><dt>{c.hoursTitle}</dt><dd>{c.hours}</dd></div>
+            <div><dt>{c.languagesTitle}</dt><dd>{c.languages}</dd></div>
+          </dl>
+        </div>
         <address>
           <strong>{clinic.name}</strong><span>{clinic.address}</span>
           <div className="partner-contact-actions">
             <a className="button button-secondary" href={`tel:${clinic.phone?.replaceAll(" ", "")}`}>{clinic.phone}</a>
-            <a className="button button-secondary" href={`mailto:${clinic.contactEmail}`}>{c.email}</a>
             <a className="button button-secondary" href={clinic.website} target="_blank" rel="noopener noreferrer">{c.website}<ArrowUpRight size={16} aria-hidden="true" /></a>
           </div>
-          <a href={`mailto:${clinic.contactEmail}`}>{clinic.contactEmail}</a>
         </address>
       </div>
     </section>

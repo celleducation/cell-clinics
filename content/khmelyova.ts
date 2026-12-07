@@ -27,8 +27,7 @@ export const khmelyovaCopy = {
     "languagesTitle": "Sprachen",
     "languages": "Deutsch · Russisch · Ukrainisch · Englisch",
     "contactTitle": "Ihr Kontakt zur Praxis",
-    "contactText": "Für eine Terminvereinbarung erreichen Sie mich telefonisch, per E-Mail oder über meine Praxiswebsite bei VivaHub.",
-    "email": "E-Mail schreiben"
+    "contactText": "Für eine Terminvereinbarung erreichen Sie mich telefonisch oder über meine Praxiswebsite bei VivaHub."
   },
   "en": {
     "title": "Dr. med. (UA) Alina Khmelyova · Zurich",
@@ -57,8 +56,7 @@ export const khmelyovaCopy = {
     "languagesTitle": "Languages",
     "languages": "German · Russian · Ukrainian · English",
     "contactTitle": "Contact the practice",
-    "contactText": "To arrange an appointment, contact me by phone, email or through my practice website at VivaHub.",
-    "email": "Send an email"
+    "contactText": "To arrange an appointment, contact me by phone or through my practice website at VivaHub."
   },
   "es": {
     "title": "Dr. med. (UA) Alina Khmelyova · Zúrich",
@@ -87,7 +85,6 @@ export const khmelyovaCopy = {
     "languagesTitle": "Idiomas",
     "languages": "Alemán · Ruso · Ucraniano · Inglés",
     "contactTitle": "Contacte con la consulta",
-    "contactText": "Para concertar una cita puede contactar conmigo por teléfono, correo electrónico o a través de mi página de consulta en VivaHub.",
-    "email": "Enviar un correo"
+    "contactText": "Para concertar una cita puede contactar conmigo por teléfono o a través de mi página de consulta en VivaHub."
   }
 };

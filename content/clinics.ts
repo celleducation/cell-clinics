@@ -34,7 +34,6 @@ const clinicDirectory: Clinic[] = [
     address: "Hohlstrasse 532, 8048 Zürich",
     website: "https://www.vivahub.ch/praxis-dr-med-alina-khmelyova",
     phone: "+41 44 538 35 85",
-    contactEmail: "khmelyova.alina@gmail.com",
     images: ["/clinics/alina-khmelyova/portrait.webp"]
   },
   {
