@@ -22,6 +22,22 @@ export type Clinic = {
 
 const clinicDirectory: Clinic[] = [
   {
+    slug: "alina-khmelyova-zuerich",
+    name: "Praxis Dr. med. (UA) Alina Khmelyova",
+    practitioner: "Dr. med. (UA) Alina Khmelyova",
+    berufsgruppe: "Arztpraxis",
+    profileAvailable: true,
+    city: "Zürich",
+    region: "Zürich",
+    countryCode: "CH",
+    coordinates: {lat: 47.3897523, lng: 8.4933264},
+    address: "Hohlstrasse 532, 8048 Zürich",
+    website: "https://www.vivahub.ch/praxis-dr-med-alina-khmelyova",
+    phone: "+41 44 538 35 85",
+    contactEmail: "khmelyova.alina@gmail.com",
+    images: ["/clinics/alina-khmelyova/portrait.webp"]
+  },
+  {
     slug: "youn-ju-lee-kassel",
     name: "Praxis Dr. med. Youn-Ju Lee",
     practitioner: "Dr. med. Youn-Ju Lee",
