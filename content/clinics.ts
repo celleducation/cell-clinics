@@ -6,7 +6,7 @@ export type Clinic = {
   practitioner: string;
   city: string;
   region: string;
-  countryCode: "DE" | "AT" | "CH" | "ES";
+  countryCode: "DE" | "AT" | "CH" | "ES" | "RS";
   profileAvailable?: boolean;
   listingOnly?: boolean;
   modelClinic?: boolean;
@@ -21,6 +21,46 @@ export type Clinic = {
 };
 
 const clinicDirectory: Clinic[] = [
+  {
+    slug: "carsten-queisser-bad-harzburg",
+    name: "Praxis Dr. med. Carsten Queißer",
+    practitioner: "Dr. med. Carsten Queißer",
+    berufsgruppe: "Arztpraxis",
+    city: "Bad Harzburg",
+    region: "Niedersachsen",
+    countryCode: "DE",
+    coordinates: {lat: 51.8778095, lng: 10.5593652},
+    address: "Herzog-Wilhelm-Straße 86, 38667 Bad Harzburg, Deutschland",
+    website: "https://www.praxis-dr-queisser.de/",
+    contactEmail: "info@praxis-dr-queisser.de",
+    phone: "+49 5322 50757"
+  },
+  {
+    slug: "vladimir-vukov-belgrad",
+    name: "Dr. Vladimir Vukov · Atlas-Klinik",
+    practitioner: "Dr. Vladimir Vukov",
+    berufsgruppe: "Arztpraxis",
+    city: "Belgrad",
+    region: "Beograd",
+    countryCode: "RS",
+    coordinates: {lat: 44.8168834, lng: 20.4801974},
+    address: "Osmana Đikića 3, 11000 Beograd, Serbien",
+    website: "https://atlasklinika.com/en/eksperti/vladimir-vukov/",
+    phone: "+381 11 7858 888"
+  },
+  {
+    slug: "nikolaus-linde-st-gallen",
+    name: "Dr. med. Nikolaus Linde · St. Gallen",
+    practitioner: "Dr. med. Nikolaus Linde",
+    berufsgruppe: "Arztpraxis",
+    city: "St. Gallen",
+    region: "St. Gallen",
+    countryCode: "CH",
+    coordinates: {lat: 47.4313040, lng: 9.3964967},
+    address: "Rorschacher Strasse 150, 9000 St. Gallen, Schweiz",
+    website: "https://www.drlinde.com/",
+    phone: "+41 71 250 17 17"
+  },
   {
     slug: "alina-khmelyova-zuerich",
     name: "Praxis Dr. med. (UA) Alina Khmelyova",
@@ -156,8 +196,8 @@ const clinicDirectory: Clinic[] = [
   {
     slug: "chris-stephan-seffer-frankfurt",
     berufsgruppe: "Arztpraxis",
-    name: "Dr. med. Chris Stephan-Seffer",
-    practitioner: "Dr. med. Chris Stephan-Seffer",
+    name: "Dr. med. Chris Seffer",
+    practitioner: "Dr. med. Chris Seffer",
     city: "Frankfurt am Main",
     region: "Hessen",
     countryCode: "DE",
