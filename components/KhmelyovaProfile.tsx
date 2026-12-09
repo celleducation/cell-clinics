@@ -62,6 +62,18 @@ export function KhmelyovaProfile({clinic, locale}: {clinic: Clinic; locale: stri
         </div>
       </div>
     </section>
+    <section className={profile.gallerySection} aria-labelledby="practice-gallery-title">
+      <div className="container">
+        <h2 id="practice-gallery-title" className="section-title">{c.galleryTitle}</h2>
+        <div className={profile.gallery}>
+          {(["waiting-area", "reception", "consultation-room"] as const).map((photo, index) => (
+            <Image key={photo} src={`/clinics/alina-khmelyova/${photo}.webp`}
+              alt={c.galleryAlts[index]} width={1400} height={index === 0 ? 2100 : 933}
+              sizes="(max-width: 700px) 92vw, (max-width: 1200px) 55vw, 650px" />
+          ))}
+        </div>
+      </div>
+    </section>
     <section id="contact" className="section clinic-profile-contact">
       <div className="container clinic-profile-contact-card">
         <div><h2 className="section-title">{c.contactTitle}</h2><p>{c.contactText}</p>

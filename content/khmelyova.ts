@@ -19,6 +19,8 @@ export const khmelyovaCopy = {
       "Hormonelles Gleichgewicht"
     ],
     "practiceTitle": "Persönlich betreut in Zürich-Altstetten",
+    "galleryTitle": "Einblicke in den VivaHub",
+    "galleryAlts": ["Wartebereich mit Sitzplätzen und Pflanzen im VivaHub", "Empfang im VivaHub Zürich-Altstetten", "Behandlungszimmer im VivaHub"],
     "practiceText": "Meine Praxis liegt im VivaHub in Zürich-Altstetten, einem modernen Gesundheitszentrum in einem Neubau. Leise Musik und eine entspannte, warme Atmosphäre sorgen dafür, dass Sie sich nicht nur als Patientin oder Patient fühlen, sondern als Mensch willkommen. Mein Team ist klein und persönlich: meine medizinische Praxisassistentin und ich.",
     "approachTitle": "Schulmedizin und Zellgesundheit",
     "approachText": "Für mich sind Schulmedizin und Zellmedizin keine Gegensätze, sondern zwei sich gegenseitig ergänzende Perspektiven. In meiner Sprechstunde betrachte ich den ganzen Menschen und seine persönlichen Gesundheitsfragen.",
@@ -48,6 +50,8 @@ export const khmelyovaCopy = {
       "Hormonal balance"
     ],
     "practiceTitle": "Personal care in Zurich-Altstetten",
+    "galleryTitle": "Inside VivaHub",
+    "galleryAlts": ["Waiting area with seating and plants at VivaHub", "Reception at VivaHub Zurich-Altstetten", "Consultation room at VivaHub"],
     "practiceText": "My practice is located at VivaHub in Zurich-Altstetten, a modern health centre in a new building. Soft music and a relaxed, warm atmosphere help you feel welcome as a person, not only as a patient. My team is small and personal: my medical practice assistant and me.",
     "approachTitle": "Conventional medicine and cellular health",
     "approachText": "For me, conventional medicine and cellular medicine are complementary perspectives. In my consultations, I consider the whole person and their individual health concerns.",
@@ -77,6 +81,8 @@ export const khmelyovaCopy = {
       "Equilibrio hormonal"
     ],
     "practiceTitle": "Atención personal en Zúrich-Altstetten",
+    "galleryTitle": "Una mirada al VivaHub",
+    "galleryAlts": ["Sala de espera con asientos y plantas en VivaHub", "Recepción de VivaHub en Zúrich-Altstetten", "Sala de consulta en VivaHub"],
     "practiceText": "Mi consulta se encuentra en VivaHub, en Zúrich-Altstetten, un moderno centro de salud en un edificio de nueva construcción. La música suave y un ambiente cálido y relajado ayudan a que se sienta bienvenido como persona, además de como paciente. Mi equipo es pequeño y cercano: mi asistente médica y yo.",
     "approachTitle": "Medicina convencional y salud celular",
     "approachText": "Para mí, la medicina convencional y la medicina celular son perspectivas complementarias. En la consulta considero a la persona en su conjunto y sus inquietudes particulares sobre la salud.",
